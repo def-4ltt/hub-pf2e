@@ -1,0 +1,35 @@
+{
+  "name": "hub-pf2e",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "importar": "tsx scripts/importacao/magias.mts && tsx scripts/importacao/divindades.mts && tsx scripts/importacao/talentos.mts && tsx scripts/importacao/biografias.mts && tsx scripts/importacao/ancestralidades.mts && tsx scripts/importacao/classes.mts && tsx scripts/importacao/condicoes.mts && tsx scripts/importacao/equipamentos.mts && tsx scripts/importacao/itens.mts && tsx scripts/importacao/runas.mts && tsx scripts/importacao/bestiario.mts B1 && tsx scripts/importacao/bestiario.mts B2 && tsx scripts/importacao/verificar.mts",
+    "verificar-dados": "tsx scripts/importacao/verificar.mts"
+  },
+  "dependencies": {
+    "lucide-react": "^0.544.0",
+    "next": "15.5.4",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "zustand": "^5.0.8"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.4",
+    "pdfjs-dist": "^4.10.38",
+    "tailwindcss": "^4",
+    "tsx": "^4.20.6",
+    "typescript": "^5",
+    "wrangler": "^4.151.1"
+  },
+  "type": "module"
+}

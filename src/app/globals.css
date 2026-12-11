@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+/* Visual inspirado no Fichas de Nimb: claro por padrão, vermelho como cor
+   primária, cards brancos com sombra suave e títulos serifados. */
+:root {
+  --fundo: #f4f1ec;
+  --superficie: #ffffff;
+  --superficie-alta: #f3eee7;
+  --borda: #e3dcd1;
+  --texto: #2b2522;
+  --suave: #6d625a;
+  --destaque: #d13235;
+  --destaque-escuro: #a3262a;
+  --destaque-texto: #ffffff;
+  --destaque-rgb: 209, 50, 53;
+  --barra: #d13235;
+  --barra-texto: #ffffff;
+  --traco: #5d1a17;
+  --traco-borda: #c9a85c;
+  --sombra: 0 1px 3px rgb(0 0 0 / 0.08), 0 1px 2px rgb(0 0 0 / 0.05);
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --fundo: #121212;
+    --superficie: #1e1e1e;
+    --superficie-alta: #2a2a2a;
+    --borda: #363636;
+    --texto: #ece7e1;
+    --suave: #a9a097;
+    --destaque: #e05558;
+    --destaque-escuro: #d13235;
+    --destaque-rgb: 224, 85, 88;
+    --barra: #1e1e1e;
+    --barra-texto: #ece7e1;
+    --traco: #6e2420;
+    --traco-borda: #b8954a;
+    --sombra: 0 1px 3px rgb(0 0 0 / 0.5);
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --fundo: #121212;
+  --superficie: #1e1e1e;
+  --superficie-alta: #2a2a2a;
+  --borda: #363636;
+  --texto: #ece7e1;
+  --suave: #a9a097;
+  --destaque: #e05558;
+  --destaque-escuro: #d13235;
+  --destaque-rgb: 224, 85, 88;
+  --barra: #1e1e1e;
+  --barra-texto: #ece7e1;
+  --traco: #6e2420;
+  --traco-borda: #b8954a;
+  --sombra: 0 1px 3px rgb(0 0 0 / 0.5);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-fundo: var(--fundo);
+  --color-superficie: var(--superficie);
+  --color-superficie-alta: var(--superficie-alta);
+  --color-borda: var(--borda);
+  --color-texto: var(--texto);
+  --color-suave: var(--suave);
+  --color-destaque: var(--destaque);
+  --color-destaque-escuro: var(--destaque-escuro);
+  --color-destaque-texto: var(--destaque-texto);
+  --color-barra: var(--barra);
+  --color-barra-texto: var(--barra-texto);
+  --color-traco: var(--traco);
+  --color-traco-borda: var(--traco-borda);
+  --font-sans: var(--fonte-corpo);
+  --font-titulo: var(--fonte-titulo);
+  --shadow-cartao: var(--sombra);
+  --shadow-cartao-destaque: 0 8px 20px rgba(var(--destaque-rgb), 0.15);
+}
+
+body {
+  background: var(--fundo);
+  color: var(--texto);
+  font-family: var(--fonte-corpo), system-ui, sans-serif;
+}
